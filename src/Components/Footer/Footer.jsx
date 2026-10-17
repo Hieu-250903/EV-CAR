@@ -119,17 +119,15 @@ const Footer = ({ setActiveTab, onOpenTestDrive, onOpenDeposit }) => {
         {/* ── Bottom Bar ─────────────────── */}
         <div className="footer-bottom-bar">
           <p className="f-copyright">
-            © 2026 EV-olution Technologies Inc. Tất cả quyền được bảo lưu.
+            © 2026 EV-olution Technologies Inc. — Tất cả quyền được bảo lưu.
           </p>
           <div className="f-bottom-links">
             <span>Chính sách bảo mật</span>
-            <span style={{ color: '#1e293b' }}>•</span>
             <span>Điều khoản dịch vụ</span>
-            <span style={{ color: '#1e293b' }}>•</span>
             <span>Euro NCAP 5★</span>
           </div>
           <button className="scroll-top-btn" onClick={scrollToTop} title="Lên đầu trang">
-            <ArrowUp size={17} />
+            <ArrowUp size={18} />
           </button>
         </div>
       </div>
