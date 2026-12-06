@@ -22,9 +22,9 @@ const Navbar = ({ activeTab, setActiveTab, onOpenTestDrive, onOpenDeposit }) => 
     { id: 'models', label: 'Dòng xe', icon: Car },
     { id: 'configurator', label: 'Tùy biến xe', icon: Sliders },
     { id: 'anatomy', label: 'Cấu tạo 3D', icon: Boxes },
-    { id: 'calculator', label: 'Tính chi phí & Vay', icon: Calculator },
+    { id: 'calculator', label: 'Chi phí & Vay', icon: Calculator },
     { id: 'charging', label: 'Trạm sạc', icon: MapPin },
-    { id: 'services', label: 'Dịch vụ & Bảo hành', icon: ShieldCheck },
+    { id: 'services', label: 'Dịch vụ', icon: ShieldCheck },
   ];
 
   const handleNavClick = (id) => {
