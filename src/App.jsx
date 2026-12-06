@@ -6,6 +6,7 @@ import Hero from "./Components/Hero/Hero";
 import Models from "./Components/Models/Models";
 import Configurator from "./Components/Configurator/Configurator";
 import Calculator from "./Components/Calculator/Calculator";
+import Anatomy from "./Components/Anatomy/Anatomy";
 import Charging from "./Components/Charging/Charging";
 import Services from "./Components/Services/Services";
 import Footer from "./Components/Footer/Footer";
@@ -134,6 +135,8 @@ const App = () => {
             onOpenDeposit={() => handleOpenDeposit()}
           />
         )}
+
+        {activeTab === "anatomy" && <Anatomy />}
 
         {activeTab === "charging" && <Charging />}
 
